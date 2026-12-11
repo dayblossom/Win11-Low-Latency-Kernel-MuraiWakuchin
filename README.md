@@ -15,6 +15,8 @@ All tests were conducted on a daily-driver Windows 11 Pro (24H2) environment wit
 <img width="443" height="661" alt="image" src="https://github.com/user-attachments/assets/b6248f7e-00bc-4acb-b602-3ff864ff7dd1" />
 
 
+This screenshot captures the final results from the 2nd test in the video linked below.
+
 Only the raw, unedited single-take proof is provided here.
 
 * **YouTube Verification Link:** https://youtu.be/HJiPaubIF_4
