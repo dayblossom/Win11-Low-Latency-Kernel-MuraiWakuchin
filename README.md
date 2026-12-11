@@ -1,5 +1,5 @@
 # How Far Can Kernel Latency Be Controlled on Windows 11?
-If my previous repository ([Win11-Optimize-MuraiVaccine]((https://github.com/dayblossom/Win11-Optimize-MuraiVaccine) represents the finished dish served on the table, this repository is the **chef's knife** that makes it possible.
+If my previous repository ([Win11-Optimize-MuraiVaccine](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine)) represents the finished dish served on the table, this repository is the **chef's knife** that makes it possible.
 
 ### The Journey: From Browser Benchmarks to the OS Kernel
 I am simply an ordinary gamer who accumulated system tweaks one by one over the years just to make games run smoothly. Without deep academic background or formal theoretical training, I stumbled upon web browser benchmarks one day and was surprised to see unusually high scores and flat **0.0ms VSYNC** lines on my everyday setup.
@@ -15,3 +15,5 @@ All tests were conducted on a daily-driver Windows 11 Pro (24H2) environment wit
 *(영문 LatencyMon Main 탭 스크린샷을 여기에 드래그해서 붙여넣으세요)*
 
 Only the raw, unedited single-take proof is provided here.
+
+* **YouTube Verification Link:** `여기에 공개 유튜브 주소를 붙여넣으세요`
