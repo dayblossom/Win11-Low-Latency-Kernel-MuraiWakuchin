@@ -12,7 +12,8 @@ All tests were conducted on a daily-driver Windows 11 Pro (24H2) environment wit
 • Test System: AMD Ryzen 7 5700X (Curve Optimizer only), 16GB DDR4 (JEDEC/Stock timings), MSI X470, RTX 3070
 • Measurement Tool: LatencyMon (Main tab only, unedited single-take OBS recording)
 
-<img width="527" height="798" alt="image" src="https://github.com/user-attachments/assets/33c1ed82-3b66-4ef7-b9cb-1c85885fcb76" />
+<img width="443" height="661" alt="image" src="https://github.com/user-attachments/assets/b6248f7e-00bc-4acb-b602-3ff864ff7dd1" />
+
 
 Only the raw, unedited single-take proof is provided here.
 
