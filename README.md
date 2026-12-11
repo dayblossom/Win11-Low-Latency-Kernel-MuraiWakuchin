@@ -16,7 +16,7 @@ Tests were conducted on a daily-driver Windows 11 Pro (24H2) environment with Wi
 * **Secondary Test System (Planned):** Intel Xeon E3-1230 v2 (4C/8T 3.3GHz), 16GB DDR3 (XMP), ASRock Z77 Extreme4, XFX RX 580, Windows 11 Pro (Bypassed)
 * **Measurement Tool:** LatencyMon (Main tab only, unedited single-take OBS recording)
 
-*(여기에 기존 LatencyMon 스크린샷 이미지를 그대로 두세요)*
+<img width="531" height="795" alt="image" src="https://github.com/user-attachments/assets/4fe3246d-27dd-4008-8a1e-5e072dc901bb" />
 
 This screenshot captures the final results from the 2nd test in the video linked below. Only the raw, unedited single-take proof is provided here.
 
