@@ -1,14 +1,13 @@
-[# How Far Can Kernel Latency Be Controlled on Windows 11?
+# How Far Can Kernel Latency Be Controlled on Windows 11?
 If my previous repository ([Win11-Optimize-MuraiVaccine](https://github.com)) represents the finished dish served on the table, this repository is the **chef's knife** that makes it possible.
 
 ### The Journey: From Browser Benchmarks to the OS Kernel
 I am simply an ordinary gamer who accumulated system tweaks one by one over the years just to make games run smoothly. Without deep academic background or formal theoretical training, I stumbled upon web browser benchmarks one day and was surprised to see unusually high scores and flat **0.0ms VSYNC** lines on my everyday setup.
 
-Curious about whether these results were normal and why they happened, I started researching on my own and opened a YouTube channel ([@DayBlossomSR]([[https://youtube.com](https://www.youtube.com/channel/UCyTq8dn2if1MZ7Ef70OyiUg)](https://www.youtube.com/channel/UCyTq8dn2if1MZ7Ef70OyiUg/))) as a personal window to share the data and see how others reacted. As the channel remained quiet with little feedback, I stepped into GitHub for the first time just a few days ago to document these browser benchmark logs. During that process, I realized I had missed the most fundamental piece at the very beginning: **proving the integrity of the OS kernel itself.** Had I caught this first, every browser and VSYNC result on my channel would have stood on even more solid ground. Instead of holding back to fit my strict upload roadmap, I decided to publish this standalone repository and video right away, as this kernel-level data holds independent value on its own.
+Curious about whether these results were normal and why they happened, I started researching on my own and opened a YouTube channel ([DayBlossomSR](https://www.youtube.com/channel/UCyTq8dn2if1MZ7Ef70OyiUg/)) as a personal window to share the data and see how others reacted. As the channel remained quiet with little feedback, I stepped into GitHub for the first time just a few days ago to document these browser benchmark logs. During that process, I realized I had missed the most fundamental piece at the very beginning: **proving the integrity of the OS kernel itself.** Had I caught this first, every browser and VSYNC result on my channel would have stood on even more solid ground. Instead of holding back to fit my strict upload roadmap, I decided to publish this standalone repository and video right away, as this kernel-level data holds independent value on its own.
 
 *(영문 LatencyMon Main 탭 스크린샷을 여기에 드래그해서 붙여넣으세요)*
 
-Only the raw, unedited single-take proof is provided for those who find their way to this repository.
+Only the raw, unedited single-take proof is provided here.
 
-* **YouTube Verification Link:** `여기에 일부 공개 유튜브 주소를 붙여넣으세요`
-](https://youtube.com/)
+* **YouTube Verification Link:** `여기에 공개 유튜브 주소를 붙여넣으세요`
