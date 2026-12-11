@@ -1,22 +1,23 @@
-# How Far Can Kernel Latency Be Controlled on Windows 11?
-If my previous repository ([Win11-Optimize-MuraiVaccine](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine)) represents the finished dish served on the table, this repository is the **chef's knife** that makes it possible.
+### How Far Can Kernel Latency Be Controlled on Windows 11?
 
-### The Journey: From Browser Benchmarks to the OS Kernel
-I am simply an ordinary gamer who accumulated system tweaks one by one over the years just to make games run smoothly. Without deep academic background or formal theoretical training, I stumbled upon web browser benchmarks one day and was surprised to see unusually high scores and flat **0.0ms VSYNC** lines on my everyday setup.
+If my previous repository ([Win11-Optimize-MuraiVaccine](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine)) represents the finished dish served on the table, this repository is the chef's knife that makes it possible.
 
-Curious about whether these results were normal and why they happened, I started researching on my own and opened a YouTube channel ([DayBlossomSR](https://www.youtube.com/channel/UCyTq8dn2if1MZ7Ef70OyiUg)) as a personal window to share the data and see how others reacted. As the channel remained quiet with little feedback, I stepped into GitHub for the first time just a few days ago to document these browser benchmark logs. During that process, I realized I had missed the most fundamental piece at the very beginning: **proving the integrity of the OS kernel itself.** Had I caught this first, every browser and VSYNC result on my channel would have stood on even more solid ground. Instead of holding back to fit my strict upload roadmap, I decided to publish this standalone repository and video right away, as this kernel-level data holds independent value on its own.
+#### The Journey: From Browser Benchmarks to the OS Kernel
 
-Kernel Latency Verification (LatencyMon)
+I am simply an ordinary gamer who accumulated system tweaks one by one over the years just to make games run smoothly. Without deep academic background or formal theoretical training, I stumbled upon web browser benchmarks one day and was surprised to see unusually high scores and flat 0.0ms VSYNC lines on my everyday setup.
+
+Curious about whether these results were normal and why they happened, I started researching on my own and opened a YouTube channel ([DayBlossomSR](https://www.youtube.com/channel/UCyTq8dn2if1MZ7Ef70OyiUg)) as a personal window to share the data and see how others reacted. As the channel remained quiet with little feedback, I stepped into GitHub for the first time just a few days ago to document these browser benchmark logs. During that process, I realized I had missed the most fundamental piece at the very beginning: proving the integrity of the OS kernel itself. Had I caught this first, every browser and VSYNC result on my channel would have stood on even more solid ground. Instead of holding back to fit my strict upload roadmap, I decided to publish this standalone repository and video right away, as this kernel-level data holds independent value on its own.
+
+#### Kernel Latency Verification (LatencyMon)
 
 Tests were conducted on a daily-driver Windows 11 Pro (24H2) environment with Windows Defender antivirus, firewall, and network active, using stock hardware clocks (no manual CPU/RAM overclocking).
-• Test System: AMD Ryzen 7 5700X (Curve Optimizer only), 16GB DDR4 (JEDEC/Stock timings), MSI X470, RTX 3070
-• Measurement Tool: LatencyMon (Main tab only, unedited single-take OBS recording)
 
-<img width="443" height="661" alt="image" src="https://github.com/user-attachments/assets/b6248f7e-00bc-4acb-b602-3ff864ff7dd1" />
+* **Primary Test System:** AMD Ryzen 7 5700X (Curve Optimizer only), 16GB DDR4 (JEDEC/Stock timings), MSI X470, RTX 3070
+* **Secondary Test System (Planned):** Intel Xeon E3-1230 v2 (4C/8T 3.3GHz), 16GB DDR3 (XMP), ASRock Z77 Extreme4, XFX RX 580, Windows 11 Pro (Bypassed)
+* **Measurement Tool:** LatencyMon (Main tab only, unedited single-take OBS recording)
 
+*(여기에 기존 LatencyMon 스크린샷 이미지를 그대로 두세요)*
 
-This screenshot captures the final results from the 2nd test in the video linked below.
-
-Only the raw, unedited single-take proof is provided here.
+This screenshot captures the final results from the 2nd test in the video linked below. Only the raw, unedited single-take proof is provided here.
 
 * **YouTube Verification Link:** https://youtu.be/HJiPaubIF_4
