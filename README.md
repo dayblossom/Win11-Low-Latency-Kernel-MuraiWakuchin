@@ -8,7 +8,7 @@ Curious about whether these results were normal and why they happened, I started
 
 Kernel Latency Verification (LatencyMon)
 
-All tests were conducted on a daily-driver Windows 11 Pro (24H2) environment with Windows Defender antivirus, firewall, and network active, using stock hardware clocks (no manual CPU/RAM overclocking).
+Tests were conducted on a daily-driver Windows 11 Pro (24H2) environment with Windows Defender antivirus, firewall, and network active, using stock hardware clocks (no manual CPU/RAM overclocking).
 • Test System: AMD Ryzen 7 5700X (Curve Optimizer only), 16GB DDR4 (JEDEC/Stock timings), MSI X470, RTX 3070
 • Measurement Tool: LatencyMon (Main tab only, unedited single-take OBS recording)
 
