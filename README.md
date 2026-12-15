@@ -24,9 +24,22 @@ This screenshot captures the final results from the 2nd test in the video linked
 
 ### Archive Plan & Upcoming Updates
 
+<details>
+<summary><b>[Archive Plan]</b> LatencyMon Logging & Documentation Policy <b>[Info]</b></summary>
+<br>
+
 From this point forward, I plan to build up a log of LatencyMon Home Edition Main tab results across my test systems. Depending on the test, these entries will be documented through cropped screenshots or direct links to unedited, single-take YouTube recordings.
 
-* **Scheduled (This Wednesday):** Link update for a 1-hour continuous audio playback test, serving as a practical endurance check for system latency stability.
+</details>
 
-* <img width="1275" height="719" alt="image" src="https://github.com/user-attachments/assets/98af22ec-2bea-46cd-87ba-6a6a46fa53a0" />
+<details open>
+<summary><b>[2026-12-16]</b> 1-Hour Continuous Audio Playback & System Latency Endurance Test <b>[Scheduled]</b></summary>
+<br>
+
+- **Test Details:** Link update for a 1-hour continuous audio playback test, serving as a practical endurance check for system latency stability.
+- **Snapshot:**
+
+<img width="1275" height="719" alt="image" src="https://github.com/user-attachments/assets/98af22ec-2bea-46cd-87ba-6a6a46fa53a0" />
+
+</details>
 
