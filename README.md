@@ -21,3 +21,12 @@ Tests were conducted on a daily-driver Windows 11 Pro (24H2) environment with Wi
 This screenshot captures the final results from the 2nd test in the video linked below. Only the raw, unedited single-take proof is provided here.
 
 * **YouTube Verification Link:** https://youtu.be/HJiPaubIF_4
+
+### Archive Plan & Upcoming Updates
+
+From this point forward, I plan to build up a log of LatencyMon Home Edition Main tab results across my test systems. Depending on the test, these entries will be documented through cropped screenshots or direct links to unedited, single-take YouTube recordings.
+
+* **Scheduled (This Wednesday):** Link update for a 1-hour continuous audio playback test, serving as a practical endurance check for system latency stability.
+
+* <img width="1275" height="719" alt="image" src="https://github.com/user-attachments/assets/98af22ec-2bea-46cd-87ba-6a6a46fa53a0" />
+
