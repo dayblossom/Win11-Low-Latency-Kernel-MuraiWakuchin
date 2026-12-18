@@ -38,8 +38,7 @@ From this point forward, I plan to build up a log of LatencyMon Home Edition Mai
 
 - **Test Details:** Link update for a 1-hour continuous audio playback test, serving as a practical endurance check for system latency stability.
 - **Snapshot:**
-
-<img width="1275" height="719" alt="image" src="https://github.com" />
+<img width="631" height="358" alt="image" src="https://github.com/user-attachments/assets/829891b7-11ea-410c-b6d0-3d7d326ae68e" />
 
 </details>
 
