@@ -32,15 +32,24 @@ From this point forward, I plan to build up a log of LatencyMon Home Edition Mai
 
 </details>
 
-<details open>
+<details>
 <summary><b>[2026-12-16]</b> 1-Hour Continuous Audio Playback & System Latency Endurance Test <b>[complete]</b></summary>
 <br>
 
 - **Test Details:** Link update for a 1-hour continuous audio playback test, serving as a practical endurance check for system latency stability.
 - **Snapshot:**
 
-<img width="1275" height="719" alt="image" src="https://github.com/user-attachments/assets/98af22ec-2bea-46cd-87ba-6a6a46fa53a0" />
+<img width="1275" height="719" alt="image" src="https://github.com" />
 
 </details>
 
 ### Upcoming Updates
+
+<details open>
+<summary><b>[2026-12-19]</b> Secondary Test System (Xeon E3-1230 v2) Kernel Latency Verification <b>[Scheduled]</b></summary>
+<br>
+
+- **Test Details:** Unedited single-take OBS recording of LatencyMon on the secondary Ivy Bridge testbed (Intel Xeon E3-1230 v2, 16GB DDR3, RX 580, Windows 11 Pro 24H2) scheduled for release on December 19 (EST).
+- **Preview Snapshot:**
+<img width="557" height="529" alt="image" src="https://github.com/user-attachments/assets/2797ed4a-5d25-49dc-92cf-0b65e722ad99" />
+
