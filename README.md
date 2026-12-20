@@ -50,5 +50,6 @@ From this point forward, I plan to build up a log of LatencyMon Home Edition Mai
 - **Preview Snapshot:**
 <img width="557" height="529" alt="image" src="https://github.com/user-attachments/assets/2797ed4a-5d25-49dc-92cf-0b65e722ad99" />
 
+https://youtu.be/qzFvDir5DW0
 
 ### Upcoming Updates
