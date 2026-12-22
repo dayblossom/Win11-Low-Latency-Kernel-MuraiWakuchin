@@ -58,7 +58,7 @@ https://youtu.be/qzFvDir5DW0
 
 ### Upcoming Updates
 
-- **Next Archive (In Queue):** Ultra-low-power white-box 2-in-1 baseline test — Intel Atom x5-Z8350 (1.44GHz, 2GB RAM, Windows 10 / Android dual-boot) standalone LatencyMon 1-minute execution logs recorded via phone camera (`Current: 312.60 μs` | `Highest: 570.0 μs` | `ISR: 54.7250 μs` | `DPC: 581.53750 μs` | `Hard pagefaults: 0`, with Everything indexing 131,670 objects active in background).
+- **Next Archive (In Queue):** Ultra-low-power white-box 2-in-1 baseline test — Intel Atom x5-Z8350 (1.44GHz, 2GB RAM, Windows 10 / Android dual-boot) standalone LatencyMon 1-minute execution logs recorded via phone camera (`Current: 312.60 μs` | `Highest: 570.0 μs` | `ISR: 54.7250 μs` | `DPC: 581.53750 μs` | `Hard pagefaults: 0`).
 
 <img width="811" height="889" alt="image" src="https://github.com/user-attachments/assets/ccdaad10-0061-42a5-8f54-ca13d8969e46" />
 
