@@ -65,8 +65,6 @@ https://youtu.be/qfYbcOACjI8
 
 ### Upcoming Updates
 
-### Upcoming Updates
-
 **[Upcoming]** Atom x5-Z8350 Real-World 1080p 60fps YouTube Playback & Stress Verification (Live Audio) **[Ready for Upload]**
 
 Following the LatencyMon baseline verification, a single-take off-screen recording (filmed on a stand with zero screen-reflection blur) of real-world 1080p 60fps YouTube playback on pure battery power is ready for release. This unified test replaces the earlier muted 1080p24/1080p60 dry runs to provide full audible speaker verification without copyright issues:
@@ -75,5 +73,5 @@ Following the LatencyMon baseline verification, a single-take off-screen recordi
 - **Stream & Audio Setup:** Official open-source 60fps film *Big Buck Bunny* (Blender Foundation) forced to **`avc1` (H.264) 1080p @ 60fps** via a lightweight Web Store extension, paired with **`opus` (251)** audio outputting live through the tablet speakers at **50% system volume** (with *Everything* active in the background).
 - **Pre-Stress Baseline (02:09 mark):** Held steady at just **89 dropped frames out of 5,439** (`1.63%` drop rate, `26.17s` buffer health) during standard windowed playback.
 - **Full Stress Test Result (05:28 mark):** Deliberately stressed mid-playback with live window resizing, theater/fullscreen mode toggling, and 5–6 repeated timeline seeks—finishing at **786 dropped frames out of 17,430** (`95.5%` frame retention, `25.91s` buffer health, zero audio dropouts or crackling).
-- **Preview Snapshot:** *(<img width="1075" height="608" alt="image" src="https://github.com/user-attachments/assets/19d99935-a12c-4038-92a4-1be95e72431d" />
-)*
+- **Preview Snapshot:** (<img width="1075" height="608" alt="image" src="https://github.com/user-attachments/assets/19d99935-a12c-4038-92a4-1be95e72431d" />
+)
