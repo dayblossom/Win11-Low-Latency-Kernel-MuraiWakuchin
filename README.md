@@ -65,5 +65,22 @@ https://youtu.be/qfYbcOACjI8
 
 ### Upcoming Updates
 
+**[Upcoming]** Atom x5-Z8350 Real-World YouTube Playback Verification (1080p24 & 1080p60) **[In Progress]**
+
+Following the LatencyMon baseline verification, single-take off-screen recordings of real-world YouTube playback on pure battery power are scheduled for upcoming release. Both tests run on **Version 159.0.8154.59 (Official Build) (32-bit)** with lightweight Web Store extensions applied for playback stability (without external OS/driver modifications):
+
+1. **Test A — 1080p @ 24fps (`avc1`) Standard Playback**
+   * **Result:** Smooth playback confirmed (`5 dropped of 2155 frames`, buffer health `7.72 s`).
+   * **Preview Snapshot:**
+     [<img width="959" height="541" alt="01" src="https://github.com/user-attachments/assets/3a47ab89-77fc-483e-ae67-1c6daa28903d" />
+
+2. **Test B — 1080p @ 60fps (`avc1`) Playback + Window Resize & Fullscreen Stress Test**
+   * **Result:** Smooth playback confirmed even during live window maximization and fullscreen transitions (`269 dropped of 6168 frames`, buffer health `65.11 s`, zero audio dropouts).
+   * **Preview Snapshot:**
+     <img width="956" height="539" alt="02" src="https://github.com/user-attachments/assets/c51185a9-fa21-4081-a3eb-008d49a35210" />
+
+
+*(Note: Both recordings were captured separately in single takes and will be uploaded individually without re-encoding or post-editing.)*
+
 
 
