@@ -65,22 +65,15 @@ https://youtu.be/qfYbcOACjI8
 
 ### Upcoming Updates
 
-**[Upcoming]** Atom x5-Z8350 Real-World YouTube Playback Verification (1080p24 & 1080p60) **[In Progress]**
+### Upcoming Updates
 
-Following the LatencyMon baseline verification, single-take off-screen recordings of real-world YouTube playback on pure battery power are scheduled for upcoming release. Both tests run on **Version 159.0.8154.108 (Official Build) (32-bit)** with lightweight Web Store extensions applied for playback stability (without external OS/driver modifications):
+**[Upcoming]** Atom x5-Z8350 Real-World 1080p 60fps YouTube Playback & Stress Verification (Live Audio) **[Ready for Upload]**
 
-1. **Test A — 1080p @ 24fps (`avc1`) Standard Playback**
-   * **Result:** Smooth playback confirmed (`5 dropped of 2155 frames`, buffer health `7.72 s`).
-   * **Preview Snapshot:**
-     [<img width="959" height="541" alt="01" src="https://github.com/user-attachments/assets/3a47ab89-77fc-483e-ae67-1c6daa28903d" />
+Following the LatencyMon baseline verification, a single-take off-screen recording (filmed on a stand with zero screen-reflection blur) of real-world 1080p 60fps YouTube playback on pure battery power is ready for release. This unified test replaces the earlier muted 1080p24/1080p60 dry runs to provide full audible speaker verification without copyright issues:
 
-2. **Test B — 1080p @ 60fps (`avc1`) Playback + Window Resize & Fullscreen Stress Test**
-   * **Result:** Smooth playback confirmed even during live window maximization and fullscreen transitions (`269 dropped of 6168 frames`, buffer health `65.11 s`, zero audio dropouts).
-   * **Preview Snapshot:**
-     <img width="956" height="539" alt="02" src="https://github.com/user-attachments/assets/c51185a9-fa21-4081-a3eb-008d49a35210" />
-
-
-*(Note: Both recordings were captured separately in single takes and will be uploaded individually without re-encoding or post-editing.)*
-
-* **Audio & Daily Usage Note:** Windows system volume was intentionally muted during these recordings solely to avoid YouTube copyright claims—as shown in *Stats for Nerds*, the **`opus (251)`** audio stream is actively decoding at `50%` player volume. In actual daily use, audio outputs cleanly without dropouts while watching standard YouTube broadcasts and live performance videos.
-* **Additional Verification (Blender Demo):** If anyone would like further verification with audible speaker output, feel free to leave a comment or open an issue—I will gladly record and upload a follow-up off-screen demo playing an official copyright-free **Blender Open Movie** (such as *Big Buck Bunny* or *Tears of Steel*) at 1080p 60fps.
+- **Test Environment:** Google Chrome **159.0.8154.108 (Official Build) (32-bit)** on stripped-down Windows 10 Pro 1909 (Build 18363.720), verified at the start of the video via `chrome://version` with zero custom command-line switches (`--flag-switches-begin --flag-switches-end`).
+- **Stream & Audio Setup:** Official open-source 60fps film *Big Buck Bunny* (Blender Foundation) forced to **`avc1` (H.264) 1080p @ 60fps** via a lightweight Web Store extension, paired with **`opus` (251)** audio outputting live through the tablet speakers at **50% system volume** (with *Everything* active in the background).
+- **Pre-Stress Baseline (02:09 mark):** Held steady at just **89 dropped frames out of 5,439** (`1.63%` drop rate, `26.17s` buffer health) during standard windowed playback.
+- **Full Stress Test Result (05:28 mark):** Deliberately stressed mid-playback with live window resizing, theater/fullscreen mode toggling, and 5–6 repeated timeline seeks—finishing at **786 dropped frames out of 17,430** (`95.5%` frame retention, `25.91s` buffer health, zero audio dropouts or crackling).
+- **Preview Snapshot:** *(<img width="1075" height="608" alt="image" src="https://github.com/user-attachments/assets/19d99935-a12c-4038-92a4-1be95e72431d" />
+)*
