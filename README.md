@@ -54,16 +54,16 @@ https://youtu.be/qzFvDir5DW0
 
 </details>
 
-
-
-### Upcoming Updates
-
-- **Next Archive (In Queue):** Ultra-low-power white-box 2-in-1 baseline test — Intel Atom x5-Z8350 (1.44GHz, 2GB RAM, Windows 10 / Android dual-boot) LatencyMon 1-minute execution logs recorded via phone camera (`Current: 312.60 μs` | `Highest: 570.0 μs` | `ISR: 54.7250 μs` | `DPC: 581.53750 μs` | `Hard pagefaults: 0`).
+<details>
+  <summary><b>[2026-12-26]</b>Ultra-low-power white-box 2-in-1 baseline test — Intel Atom x5-Z835<b>[Complete]</b></summary>
+Ultra-low-power white-box 2-in-1 baseline test — Intel Atom x5-Z8350 (1.44GHz, 2GB RAM, Windows 10 / Android dual-boot) LatencyMon 1-minute execution logs recorded via phone camera (`Current: 312.60 μs` | `Highest: 570.0 μs` | `ISR: 54.7250 μs` | `DPC: 581.53750 μs` | `Hard pagefaults: 0`).
 
 <img width="811" height="889" alt="image" src="https://github.com/user-attachments/assets/ccdaad10-0061-42a5-8f54-ca13d8969e46" />
+https://youtu.be/qfYbcOACjI8
 
+</details>
 
-
+### Upcoming Updates
 
 
 
