@@ -82,5 +82,5 @@ Following the LatencyMon baseline verification, single-take off-screen recording
 
 *(Note: Both recordings were captured separately in single takes and will be uploaded individually without re-encoding or post-editing.)*
 
-* **Audio & Daily Usage Note:** Audio was intentionally muted during these recordings solely to avoid YouTube copyright claims. In actual daily use, audio outputs cleanly without dropouts while watching standard YouTube broadcasts and live performance videos.
-* **Additional Verification (Blender Demo):** If anyone would like further verification with audio enabled, feel free to leave a comment or open an issue—I will gladly record and upload a follow-up off-screen demo playing an official copyright-free **Blender Open Movie** (such as *Big Buck Bunny* or *Tears of Steel*) at 1080p 60fps.
+* **Audio & Daily Usage Note:** Windows system volume was intentionally muted during these recordings solely to avoid YouTube copyright claims—as shown in *Stats for Nerds*, the **`opus (251)`** audio stream is actively decoding at `50%` player volume. In actual daily use, audio outputs cleanly without dropouts while watching standard YouTube broadcasts and live performance videos.
+* **Additional Verification (Blender Demo):** If anyone would like further verification with audible speaker output, feel free to leave a comment or open an issue—I will gladly record and upload a follow-up off-screen demo playing an official copyright-free **Blender Open Movie** (such as *Big Buck Bunny* or *Tears of Steel*) at 1080p 60fps.
