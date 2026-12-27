@@ -82,5 +82,9 @@ Following the LatencyMon baseline verification, single-take off-screen recording
 
 *(Note: Both recordings were captured separately in single takes and will be uploaded individually without re-encoding or post-editing.)*
 
+* **Audio & Daily Usage Note:** Audio was intentionally muted during these recordings solely to avoid YouTube copyright claims. In actual daily use, audio outputs cleanly without dropouts while watching standard YouTube broadcasts and live performance videos.
+* **Open Verification (Blender Demo):** If anyone doubts the authenticity or real-world smoothness of this playback, feel free to leave a comment or open an issue—I will gladly record and upload a follow-up off-screen video playing an official copyright-free **Blender Open Movie** (such as *Big Buck Bunny* or *Tears of Steel*) at 1080p 60fps with full audio enabled.
+
+
 
 
