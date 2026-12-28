@@ -63,15 +63,16 @@ https://youtu.be/qfYbcOACjI8
 
 </details>
 
-### Upcoming Updates
-
-**[Upcoming]** Atom x5-Z8350 Real-World 1080p 60fps YouTube Playback & Stress Verification (Live Audio) **[Ready for Upload]**
-
-Following the LatencyMon baseline verification, a single-take off-screen recording (filmed on a stand with zero screen-reflection blur) of real-world 1080p 60fps YouTube playback on pure battery power is ready for release. This unified test replaces the earlier muted 1080p24/1080p60 dry runs to provide full audible speaker verification without copyright issues:
+  <summary><b>[2026-12-27]</b> Atom x5-Z8350 Real-World 1080p 60fps YouTube Playback & Stress Verification (Live Audio) <b>[Complete]</b></summary>
+Following the LatencyMon baseline verification, a single-take off-screen recording (filmed on a stand with zero screen-reflection blur) of real-world 1080p 60fps YouTube playback on pure battery power has been released. This unified test replaces the earlier muted 1080p24/1080p60 dry runs to provide full audible speaker verification without copyright issues:
 
 - **Test Environment:** Google Chrome **159.0.8154.108 (Official Build) (32-bit)** on stripped-down Windows 10 Pro 1909 (Build 18363.720), verified at the start of the video via `chrome://version` with zero custom command-line switches (`--flag-switches-begin --flag-switches-end`).
-- **Stream & Audio Setup:** Official open-source 60fps film *Big Buck Bunny* (Blender Foundation) forced to **`avc1` (H.264) 1080p @ 60fps** via a lightweight Web Store extension, paired with **`opus` (251)** audio outputting live through the tablet speakers at **50% system volume** (with *Everything* active in the background).
+- **Stream & Audio Setup:** Official open-source 60fps film *Big Buck Bunny* (Blender Foundation) forced to **`avc1` (H.264) 1080p @ 60fps** via a lightweight Web Store extension, paired with **`opus` (251)** audio outputting live through the tablet speakers at **50% system volume**.
 - **Pre-Stress Baseline (02:09 mark):** Held steady at just **89 dropped frames out of 5,439** (`1.63%` drop rate, `26.17s` buffer health) during standard windowed playback.
-- **Full Stress Test Result (05:28 mark):** Deliberately stressed mid-playback with live window resizing, theater/fullscreen mode toggling, and 5–6 repeated timeline seeks—finishing at **786 dropped frames out of 17,430** (`95.5%` frame retention, `25.91s` buffer health, zero audio dropouts or crackling).
-- **Preview Snapshot:** (<img width="1075" height="608" alt="image" src="https://github.com/user-attachments/assets/19d99935-a12c-4038-92a4-1be95e72431d" />
-)
+- **Full Stress Test Result (05:30 mark):** Deliberately stressed mid-playback with live window resizing, theater/fullscreen mode toggling, and 5–6 repeated timeline seeks—finishing at **788 dropped frames out of 17,552** (`95.51%` frame retention, `25.91s` buffer health, zero audio dropouts or crackling).
+
+<img width="1075" height="608" alt="image" src="https://github.com/user-attachments/assets/19d99935-a12c-4038-92a4-1be95e72431d" />
+https://github.com/dayblossom/Win11-Low-Latency-Kernel-MuraiWakuchin/releases/tag/Z8350-Youtube-1080p60f-play-chrome159
+https://youtu.be/q_7B6ndSbyI
+
+ 
