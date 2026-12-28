@@ -72,7 +72,11 @@ Following the LatencyMon baseline verification, a single-take off-screen recordi
 - **Full Stress Test Result (05:30 mark):** Deliberately stressed mid-playback with live window resizing, theater/fullscreen mode toggling, and 5–6 repeated timeline seeks—finishing at **788 dropped frames out of 17,552** (`95.51%` frame retention, `25.91s` buffer health, zero audio dropouts or crackling).
 
 <img width="1075" height="608" alt="image" src="https://github.com/user-attachments/assets/19d99935-a12c-4038-92a4-1be95e72431d" />
+
+Release
 https://github.com/dayblossom/Win11-Low-Latency-Kernel-MuraiWakuchin/releases/tag/Z8350-Youtube-1080p60f-play-chrome159
+
 https://youtu.be/q_7B6ndSbyI
 
+### Upcoming Updates
  
