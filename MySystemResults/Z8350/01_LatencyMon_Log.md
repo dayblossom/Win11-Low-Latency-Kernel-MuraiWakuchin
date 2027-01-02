@@ -1,3 +1,6 @@
+<img width="1911" height="1084" alt="image" src="https://github.com/user-attachments/assets/e5fd4dae-ea4e-47ec-ba70-8fad7248a2a3" />
+
+
 # Atom x5-Z8350 LatencyMon Standalone Verification Log
 
 * **Test Condition:** Pure Battery Power (AC Adapter Unplugged), Windows 10 Pro 1909 (Build 18363 x64)
